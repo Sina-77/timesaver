@@ -8,6 +8,8 @@
 [![PHP](https://img.shields.io/badge/PHP-7.4%2B-777BB4)](https://www.php.net)
 [![License](https://img.shields.io/badge/License-GPL--2.0-green)](LICENSE)
 
+**📥 دانلود سریع:** [`timesaver.zip` از صفحه Releases](https://github.com/Sina-77/timesaver/releases/latest)
+
 ## ✨ ویژگی‌ها (Features)
 
 | ویژگی | توضیح |
@@ -24,7 +26,7 @@
 ## 📦 نصب (Installation)
 
 **روش ۱ — پیشخوان وردپرس**
-1. فایل `timesaver.zip` را دانلود کنید.
+1. فایل `timesaver.zip` را از [صفحه Releases](https://github.com/Sina-77/timesaver/releases/latest) دانلود کنید.
 2. پیشخوان → افزونه‌ها → افزودن → **بارگذاری افزونه** → انتخاب zip → نصب.
 3. افزونه را **فعال** کنید.
 4. ویجت «TimeSaver» را در پیشخوان ببینید.
