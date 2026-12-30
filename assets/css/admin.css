@@ -1,0 +1,59 @@
+/* TimeSaver — admin widget & settings styles */
+
+.ts-widget .ts-stats {
+        display: flex;
+        gap: 10px;
+        margin: 8px 0 16px;
+}
+
+.ts-widget .ts-stat {
+        flex: 1;
+        background: #f0f6fc;
+        border: 1px solid #cfe0f4;
+        border-radius: 8px;
+        padding: 10px 8px;
+        text-align: center;
+}
+
+.ts-widget .ts-num {
+        display: block;
+        font-size: 22px;
+        font-weight: 700;
+        color: #1d4ed8;
+        direction: ltr;
+}
+
+.ts-widget .ts-label {
+        display: block;
+        margin-top: 2px;
+        font-size: 12px;
+        color: #555;
+}
+
+.ts-widget .ts-actions {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px;
+}
+
+.ts-widget .ts-btn {
+        text-align: center;
+}
+
+.ts-widget .ts-footer {
+        margin-top: 12px;
+        font-size: 12px;
+        color: #666;
+}
+
+.ts-radio {
+        margin-left: 16px;
+}
+
+.ts-inline-field {
+        display: inline-block;
+        margin-right: 16px;
+        padding: 4px 8px;
+        background: #f6f7f7;
+        border-radius: 4px;
+}
